@@ -46,7 +46,7 @@ services:
         max-file: "1"
 
   search:
-    image: us-west1-docker.pkg.dev/ecosis-prod/pub/ecosis-search:dev
+    image: us-west1-docker.pkg.dev/ecosis-prod/pub/ecosis-search:v2.1.0
     restart: always
     environment:
       - MONGO_HOST=mongo
@@ -62,7 +62,7 @@ services:
         max-file: "1"
 
   ckan:
-    image: us-west1-docker.pkg.dev/ecosis-prod/pub/ecosis-data:main
+    image: us-west1-docker.pkg.dev/ecosis-prod/pub/ecosis-data:v3.1.0
     restart: always
     volumes:
       - ckan-data:/var/lib/ckan
